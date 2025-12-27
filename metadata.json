@@ -1,0 +1,7 @@
+{
+  "name": "Burmese Real-time Transcriber",
+  "description": "A real-time speech-to-text application that transcribes spoken Burmese into text using the Gemini API. Speak into your microphone and see the live transcription appear on the screen.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
